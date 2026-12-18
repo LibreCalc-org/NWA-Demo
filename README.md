@@ -14,9 +14,9 @@ See also the [EADK and `librecalc.h` reference](https://librecalc.nl/reference/l
 
 ## Building
 
-You need `arm-none-eabi-gcc` (with newlib), GNU Make, curl and Python 3 with Pillow. Installing also
-needs `ld.lld` and `llvm-objcopy` (or a Rust toolchain, whose `rust-lld` and
-`rust-objcopy` work too), and installing over USB needs pyusb and libusb.
+You need `arm-none-eabi-gcc` (with newlib), GNU Make, curl, `llvm-objcopy` and Python 3 with Pillow.
+Installing also needs `ld.lld`, and over USB pyusb and libusb. A Rust toolchain's `rust-objcopy` and
+`rust-lld` work in place of the LLVM tools.
 
 ```sh
 make                 # build/demo.nwa, for Epsilon (nwlink) and LibreCalc
